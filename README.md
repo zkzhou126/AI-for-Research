@@ -276,6 +276,9 @@ For more details, please refer to the paper: [From Hypothesis to Publication: A 
 - **ResearchCodeAgent: An LLM Multi-Agent System for Automated Codification of Research Methodologies**, AAAI 2025, [[paper](https://arxiv.org/abs/2504.20117)]
 - **Curie: Toward Rigorous and Automated Scientific Experimentation with AI Agents**, arxiv.2502.16069, [[paper](https://arxiv.org/abs/2502.16069)]
 - **An AI Co-Data-Scientist for Prioritizing Candidate Biomarkers from Wearable Sensor Data**, arXiv.2604.14615, [[paper](https://arxiv.org/abs/2604.14615)]
+- **OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents**, arXiv.2504.16918, [[paper](https://arxiv.org/abs/2504.16918)]
+- **AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing**, arXiv.2602.17607, [[paper](https://arxiv.org/abs/2602.17607)]
+- **AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search**, arXiv.2608.11250, [[paper](https://arxiv.org/abs/2608.11250)]
 
 ### Manuscript Publication
 ![ManuscriptPublication](figure/ManuscriptPublication.png)
@@ -448,6 +451,7 @@ For more details, please refer to the paper: [From Hypothesis to Publication: A 
 - **MMCR: Benchmarking Cross-Source Reasoning in Scientific Papers**, arXiv.2503.16856,[[paper](https://arxiv.org/abs/2503.16856)]
 - **PaperBench: Evaluating AI's Ability to Replicate AI Research**, arXiv.2504.01848,[[paper](https://arxiv.org/abs/2504.01848)]
 - **SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents**, arXiv.2610.21082, [[paper](https://arxiv.org/abs/2610.21082)]
+- **PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting**, arXiv.2606.08878, [[paper](https://arxiv.org/abs/2606.08878)]
 
 
 
